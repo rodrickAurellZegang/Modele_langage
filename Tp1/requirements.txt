@@ -1,0 +1,9 @@
+transformers==4.57.6
+torch==2.2.2
+plotly==6.5.2
+scikit-learn==1.8.0
+numpy==1.26.4
+pandas==3.0.1
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+safetensors==0.7.0
